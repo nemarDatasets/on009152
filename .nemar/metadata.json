@@ -2,6 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG, gaze, and hand kinematics during the planning and execution of interceptive movements",
+  "description": "This dataset contains EEG, eye-tracking, cursor trajectory, and trial-level behavioral data from 34 healthy adults performing a manual interception task. Targets moved along a circular trajectory at three angular velocities (75, 105, and 135 deg/s) and appeared on the left or right side of the screen. Motion direction and speed were cued 2 seconds before target motion onset, allowing advance motor preparation.",
+  "methods_description": "Each participant completed one session of nine behavioral blocks of 42 trials each. EEG was recorded at 1000 Hz and stored as EDF files, sometimes split into several segments per participant. Cursor, target, and eye-tracking samples were logged by the task loop and aligned to the EEG using hardware trigger markers.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -12,6 +14,26 @@
     "Xiaoxiao Bai": {},
     "Tarkeshwar Singh": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "eye tracking"
+    },
+    {
+      "term": "manual interception"
+    },
+    {
+      "term": "sensorimotor beta oscillations"
+    },
+    {
+      "term": "motor preparation"
+    },
+    {
+      "term": "visuomotor coordination"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds009152.v1.0.0",
@@ -35,13 +57,13 @@
     }
   ],
   "resource_type_general": "Dataset",
+  "resource_type_specific": "Neuroimaging Dataset",
   "modalities": [
     "beh",
     "eeg"
   ],
-  "resource_type_specific": "Neuroimaging Dataset",
   "sizes": [
-    "15.27 GB (46 files)"
+    "16.52 GB (347 files)"
   ],
   "formats": [
     ".csv",
@@ -51,28 +73,6 @@
     ".md",
     ".tsv",
     ".yml"
-  ],
-  "description": "This dataset contains EEG, eye-tracking, cursor trajectory, and trial-level behavioral data from 34 healthy adults performing a manual interception task. Participants intercepted targets moving along a circular path at three angular velocities (75, 105, and 135 deg/s), appearing on the left or right side of the screen. Target direction and speed were cued 2 seconds before motion onset, allowing advance motor preparation and enabling study of sensorimotor activity during planning and execution.",
-  "methods_description": "Each participant completed one session of nine behavioral blocks of 42 trials each. EEG was recorded in EDF format at 1000 Hz, with some recordings split into multiple segments. Cursor, target, and eye-tracking samples were logged during the task loop and aligned to EEG via hardware triggers.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "eye tracking"
-    },
-    {
-      "term": "manual interception"
-    },
-    {
-      "term": "motor preparation"
-    },
-    {
-      "term": "visuomotor coordination"
-    },
-    {
-      "term": "sensorimotor beta oscillations"
-    }
   ],
   "source_hash": "bca0bb4f09d82b92327b19f273ed758817efa22d3a4b074f24e13fd116633fce"
 }
