@@ -1,11 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "dataset_id": "on009152",
+  "source": "openneuro",
+  "source_id": "ds009152",
   "title": "EEG, gaze, and hand kinematics during the planning and execution of interceptive movements",
-  "description": "This dataset contains EEG, eye-tracking, cursor trajectory, and trial-level behavioral data from 34 healthy adults performing a manual interception task. Targets moved along a circular trajectory at three angular velocities (75, 105, and 135 deg/s) and appeared on the left or right side of the screen. Motion direction and speed were cued 2 seconds before target motion onset, allowing advance motor preparation.",
-  "methods_description": "Each participant completed one session of nine behavioral blocks of 42 trials each. EEG was recorded at 1000 Hz and stored as EDF files, sometimes split into several segments per participant. Cursor, target, and eye-tracking samples were logged by the task loop and aligned to the EEG using hardware trigger markers.",
-  "license": "CC0",
-  "dataset_type": "raw",
   "authors": {
     "Jia-Hao Wu": {},
     "Liangzhu Zhang": {},
@@ -14,65 +12,28 @@
     "Xiaoxiao Bai": {},
     "Tarkeshwar Singh": {}
   },
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "eye tracking"
-    },
-    {
-      "term": "manual interception"
-    },
-    {
-      "term": "sensorimotor beta oscillations"
-    },
-    {
-      "term": "motor preparation"
-    },
-    {
-      "term": "visuomotor coordination"
-    }
-  ],
+  "license": "CC0",
+  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds009152.v1.0.0",
       "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/on009152",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/on009152",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "IsIdenticalTo"
     }
+  ],
+  "pipeline_stage": "seeded",
+  "bids_version": "1.11.1",
+  "recording_modality": [
+    "beh",
+    "eeg"
+  ],
+  "datatypes": [
+    "beh",
+    "eeg"
   ],
   "funding_references": [
     {
       "funder_name": "National Science Foundation"
     }
-  ],
-  "resource_type_general": "Dataset",
-  "resource_type_specific": "Neuroimaging Dataset",
-  "modalities": [
-    "beh",
-    "eeg"
-  ],
-  "sizes": [
-    "16.52 GB (347 files)"
-  ],
-  "formats": [
-    ".csv",
-    ".edf",
-    ".json",
-    ".jsonl",
-    ".md",
-    ".tsv",
-    ".yml"
-  ],
-  "source_hash": "bca0bb4f09d82b92327b19f273ed758817efa22d3a4b074f24e13fd116633fce"
+  ]
 }
