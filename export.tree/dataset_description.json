@@ -1,0 +1,31 @@
+{
+    "Name": "EEG, gaze, and hand kinematics during the planning and execution of interceptive movements",
+    "BIDSVersion": "1.11.1",
+    "DatasetType": "raw",
+    "Authors": [
+        "Jia-Hao Wu",
+        "Liangzhu Zhang",
+        "Ethan T Costella",
+        "Xuhui Liu",
+        "Xiaoxiao Bai",
+        "Tarkeshwar Singh"
+    ],
+    "Keywords": [
+        "EEG",
+        "sensorimotor",
+        "eye tracking",
+        "mouse tracking",
+        "manual interception",
+        "visuomotor coordination",
+        "motor preparation"
+    ],
+    "License": "CC0",
+    "HowToAcknowledge": "Please cite the dataset DOI and the original study, which describes the experimental design and data collection.",
+    "Funding": [
+        "National Science Foundation"
+    ],
+    "EthicsApprovals": [
+        "PSU 00027514"
+    ],
+    "DatasetDOI": "doi:10.18112/openneuro.ds009152.v1.0.0"
+}
