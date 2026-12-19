@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.on009152-blue)](https://doi.org/10.82901/nemar.on009152)
+
 # EEG, gaze, and hand kinematics during the preparation and execution of interceptive movements
 
 ## Summary
