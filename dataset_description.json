@@ -27,12 +27,13 @@
   "EthicsApprovals": [
     "PSU 00027514"
   ],
-  "DatasetDOI": "doi:10.18112/openneuro.ds009152.v1.0.0",
+  "DatasetDOI": "10.82901/nemar.on009152",
   "SourceDatasets": [
     {
       "DOI": "doi:10.18112/openneuro.ds009152.v1.0.0",
       "URL": "https://openneuro.org/datasets/ds009152/versions/1.0.0",
       "Version": "1.0.0"
     }
-  ]
+  ],
+  "Version": "1.0.0"
 }
